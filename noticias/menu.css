@@ -1,0 +1,249 @@
+.acoes-topo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.btn-tema,
+.menu-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    margin: 0;
+    padding: 0;
+    margin: 0;
+    border: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.14);
+    color: #fff;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background 0.3s, transform 0.3s;
+}
+
+.btn-tema:hover,
+.menu-toggle:hover {
+    background: rgba(255, 255, 255, 0.28);
+}
+
+.btn-tema:focus-visible,
+.menu-toggle:focus-visible,
+header nav#menu a:focus-visible {
+    outline: 2px solid rgb(252, 236, 216);
+    outline-offset: 2px;
+}
+
+.btn-tema svg,
+.menu-toggle svg {
+    display: block;
+    width: 22px;
+    height: 22px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.btn-tema .icone-sol { display: none; }
+body.tema-escuro .btn-tema .icone-lua { display: none; }
+body.tema-escuro .btn-tema .icone-sol { display: block; }
+
+.menu-toggle { display: none; }
+
+.menu-toggle path {
+    transition: transform 0.3s, opacity 0.2s;
+    transform-box: fill-box;
+    transform-origin: center;
+}
+.menu-toggle[aria-expanded="true"] .l1 { transform: translateY(6px) rotate(45deg); }
+.menu-toggle[aria-expanded="true"] .l2 { opacity: 0; }
+.menu-toggle[aria-expanded="true"] .l3 { transform: translateY(-6px) rotate(-45deg); }
+
+body {
+    background-color: rgb(250, 249, 246);
+    color: rgb(0, 0, 0);
+}
+
+body.tema-escuro {
+    background-color: rgb(36, 40, 34);
+    color: rgb(255, 255, 255);
+}
+
+body header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+body header,
+body footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    width: 100%;
+    padding: 10px 24px;
+    background-color: rgb(89, 121, 40);
+    color: #fff;
+    font-family: "Hind Kochi", "Hind", Arial, sans-serif;
+}
+
+body footer {
+    margin-top: 100px;
+    padding: 10px 30px;
+}
+
+body .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+body .logo img {
+    width: 60px;
+    height: auto;
+}
+
+body .nome-marca {
+    display: flex;
+    flex-direction: column;
+    color: #fff;
+    font-family: "Hind Kochi", "Hind", Arial, sans-serif;
+    font-weight: bold;
+}
+
+body .nome-marca h1,
+body .nome-marca h2,
+body .nome-marca h3 {
+    margin: 0;
+    color: #fff;
+    font-family: inherit;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+body .nome-marca h1 { font-size: 16px; }
+body .nome-marca h2 { font-size: 14px; }
+body .nome-marca h3 { font-size: 12px; margin-top: 6px; }
+
+body .nome-marca .ordinal {
+    margin: 0 2px 0 1px;
+    font-size: 0.7em;
+    line-height: 1;
+    vertical-align: top;
+}
+
+body header nav#menu {
+    align-items: center;
+    gap: 28px;
+    padding: 0;
+}
+
+body header nav#menu a {
+    margin-top: 0;
+    padding: 10px;
+    color: #fff;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+body header nav#menu a:hover {
+    color: rgb(252, 236, 216);
+    transform: scale(1.1);
+}
+
+body header nav#menu a.login {
+    padding: 4px 14px;
+    border: 1px solid white;
+    border-radius: 999px;
+}
+
+body footer .direitos {
+    margin: 6px 0 0;
+    color: #fff;
+    font-family: "Hind Kochi", "Hind", Arial, sans-serif;
+    font-size: 16px;
+    text-align: right;
+}
+
+@media (max-width: 768px) {
+    body header {
+        flex-direction: row;
+        flex-wrap: nowrap;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .menu-toggle { display: inline-flex; }
+
+    body header nav#menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        z-index: 50;
+        flex-direction: column;
+        align-items: stretch;
+        flex-wrap: nowrap;
+        gap: 0;
+        width: auto;
+        padding: 6px 20px 14px;
+        background: rgb(89, 121, 40);
+        border-top: 1px solid rgba(255, 255, 255, 0.25);
+        box-shadow: 0 10px 18px rgba(0, 0, 0, 0.25);
+    }
+
+    body header nav#menu.aberto { display: flex; }
+
+    body header nav#menu a,
+    body header nav#menu a.login {
+        display: block;
+        margin: 0;
+        padding: 14px 4px;
+        border: 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.22);
+        border-radius: 0;
+        color: #fff;
+        font-size: 16px;
+        text-align: left;
+        transform: none;
+    }
+
+    body header nav#menu a:last-child { border-bottom: 0; }
+
+    body header nav#menu a:hover {
+        background: rgba(255, 255, 255, 0.1);
+        color: rgb(252, 236, 216);
+        transform: none;
+    }
+
+    body header,
+    body footer {
+        padding: 10px 16px;
+    }
+
+    body footer {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 16px;
+        margin-top: 30px;
+        padding: 22px 16px;
+        text-align: center;
+    }
+
+    body footer .direitos { text-align: center; }
+
+    body .logo img { width: 36px; }
+    body .nome-marca h1 { display: none; }
+    body .nome-marca h2 { font-weight: normal; }
+    body .nome-marca h3 { margin-top: 2px; font-size: 11px; font-weight: normal; }
+}

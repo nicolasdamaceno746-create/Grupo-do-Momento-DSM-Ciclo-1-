@@ -1,0 +1,226 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+    background-color: #f4eef3;
+    color: #222;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.cabecalho {
+    width: 100%;
+    min-height: 74px;
+    padding: 10px 4.5%;
+    background-color: rgb(89, 121, 40);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.marca {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+.marca img {
+    width: 48px;
+    height: auto;
+    object-fit: contain;
+}
+
+.nome-marca {
+    display: flex;
+    flex-direction: column;
+    font-weight: normal;
+    line-height: 1.15;
+}
+
+.nome-marca strong { font-size: 15px; }
+.nome-marca span { font-size: 12px; }
+.nome-marca small { font-size: 10px; margin-top: 4px; }
+
+#menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    padding: 9px 8px;
+    transition: 0.2s;
+}
+
+#menu a:hover { color: rgb(252, 236, 216); }
+
+#menu {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.banner {
+    width: 100%;
+    height: clamp(230px, 38vw, 440px);
+    position: relative;
+    overflow: hidden;
+    background-color: #31452a;
+}
+
+.banner img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 28%;
+}
+
+.banner-sombra {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent 45%, rgba(0, 0, 0, 0.55));
+}
+
+.banner h1 {
+    position: absolute;
+    right: 5%;
+    bottom: 25px;
+    color: white;
+    font-size: clamp(23px, 3vw, 36px);
+    font-weight: 400;
+    text-shadow: 0 2px 7px rgba(0, 0, 0, 0.6);
+}
+
+.noticias {
+    width: min(1120px, 90%);
+    margin: 0 auto;
+    padding: 30px 0 15px;
+}
+
+.cabecalho-noticias { margin-bottom: 22px; }
+
+.identificador {
+    color: rgb(89, 121, 40);
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1.4px;
+}
+
+.cabecalho-noticias h2 {
+    margin-top: 5px;
+    font-size: 23px;
+    font-weight: 500;
+}
+
+.noticia {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(250px, 0.8fr);
+    align-items: center;
+    gap: 28px;
+    padding: 22px 0;
+    border-top: 1px solid #ded6dc;
+}
+
+.texto-noticia { min-width: 0; }
+
+.categoria {
+    display: inline-block;
+    margin-bottom: 6px;
+    color: rgb(89, 121, 40);
+    font-size: 12px;
+}
+
+.texto-noticia h3 {
+    margin-bottom: 10px;
+    color: #202020;
+    font-size: 18px;
+    line-height: 1.3;
+    font-weight: 600;
+}
+
+.texto-noticia p {
+    color: #454045;
+    font-size: 13px;
+    line-height: 1.55;
+}
+
+.texto-noticia time {
+    display: block;
+    margin-top: 14px;
+    color: #71834f;
+    font-size: 11px;
+    text-align: right;
+}
+
+.foto-noticia {
+    display: block;
+    width: 100%;
+    height: 175px;
+    border-radius: 2px;
+    object-fit: cover;
+}
+
+.foto-arandu { object-position: center 40%; }
+.foto-desafio { object-position: center 35%; }
+
+.rodape {
+    width: 100%;
+    padding: 18px 4.5%;
+    margin-top: 25px;
+    background-color: rgb(89, 121, 40);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+@media (max-width: 768px) {
+    .banner { height: 230px; }
+    .banner h1 { right: 5%; bottom: 18px; }
+
+    .noticias { width: 90%; padding-top: 23px; }
+
+    .noticia {
+        grid-template-columns: 1fr;
+        gap: 13px;
+        padding: 19px 0;
+    }
+
+    .foto-noticia { height: 210px; }
+    .texto-noticia h3 { font-size: 17px; }
+    .texto-noticia p { font-size: 13px; }
+
+}
+
+@media (max-width: 400px) {
+    .banner { height: 190px; }
+    .foto-noticia { height: 175px; }
+    .cabecalho-noticias h2 { font-size: 20px; }
+}
+
+body.tema-escuro { background-color: rgb(36, 40, 34); color: #fff; }
+body.tema-escuro .texto-noticia h3,
+body.tema-escuro .cabecalho-noticias h2 { color: #fff; }
+body.tema-escuro .texto-noticia p { color: rgb(224, 229, 218); }
+body.tema-escuro .noticia { border-top-color: rgb(61, 79, 46); }
+body.tema-escuro .categoria,
+body.tema-escuro .identificador,
+body.tema-escuro .texto-noticia time { color: #b8d38c; }
+
+.cabecalho { padding: 10px 30px; min-height: 0; }
+.rodape { padding: 10px 30px; }
+.marca img { width: 60px; }
+.nome-marca strong { font-size: 16px; }
+.nome-marca span { font-size: 14px; }
+.nome-marca small { font-size: 12px; margin-top: 6px; }
+.nome-marca strong, .nome-marca span, .nome-marca small { font-weight: bold; }
+#menu { gap: 32px; }
+#menu a { font-size: 16px; padding: 10px; }

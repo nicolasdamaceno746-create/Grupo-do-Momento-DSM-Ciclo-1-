@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="PT-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2º Gaae</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+            padding: 10px 30px;
+            background-color:rgb(89, 121, 40) ;
+        }.tema-escuro {
+            background-color: rgb(36, 40, 34);
+            color: white;
+        }
+        .logo {
+           display: flex;
+           align-items: center;
+           gap: 10px;
+        }
+        .logo img {
+            width: 60px;
+            height: auto;
+        }
+        .nome-marca{
+            display: flex;
+            flex-direction: column;
+            color:white;
+            font-family: "Hind Kochi", "Hind", Arial, sans-serif;
+            font-weight: normal;
+        }
+        .nome-marca h1{
+           font-size: 16px;
+        }
+        .nome-marca h2{
+            font-size: 14px;
+        }
+        .nome-marca h3{
+            font-size: 12px;
+            margin-top: 6px;
+        }
+        nav {
+            padding: 10px;
+            display: flex;
+            gap: 32px;
+        }
+        a{
+            margin-top: 20px;
+            transition: 0.3s;
+            color: white;
+            padding: 10px;
+            text-decoration: none;
+            font-family: "Hind Kochi", "Hind", Arial, sans-serif;
+            font-size: 16px;
+        }
+        a:hover {
+            color: rgb(252, 236, 216);
+            transform: scale(1.1);
+        }
+
+        body{
+          font-family: "Inter", Arial, sans-serif;
+          background-color: rgb(250, 249, 246);
+        }
+        main{
+            margin-top: 24px;
+            text-align: center;
+        }
+        .titulo h1{
+            font-family: "Hind Kochi", "Hind", Arial, sans-serif;
+            color:rgb(89, 121, 40);
+            font-size: 25px;
+            border-bottom: 2px solid rgb(145, 172, 103);
+            padding-bottom: 12px;
+            width: 800px;
+            margin: 30px auto;
+        }
+
+       .caixa1{
+        display: flex;
+        flex-direction: row-reverse;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+        align-items: center;
+       }
+       .textos{
+        margin-bottom: 120px;
+       }
+       .texto1{
+        max-width: 500px;
+        text-align: left;
+        font-size: 16px;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        padding-bottom: 24px;
+        border-bottom: 2px solid rgb(145, 172, 103);
+       }
+       section img {
+        box-shadow: 2px 3px 8px rgb(43, 43, 43);
+       }
+       #exer1{
+        width: 521px;
+        height: 346px;
+        margin-top: 16px;
+        float: right;
+        border-radius: 24px;
+       }
+       .texto2{
+        margin-top: 20px;
+        max-width: 500px;
+        text-align: left;
+        font-size: 16px;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+       }
+
+       .caixa2{
+       display: flex;
+       flex-direction: row;
+       flex-wrap: wrap;
+       justify-content: space-evenly;
+       align-items: center ;
+       }
+       #exer2{
+        width: 536px;
+        height: 358px;
+        margin-top: -80px;
+        float: left;
+        border-radius: 24px;
+       }
+       .texto3{
+        max-width: 500px;
+        height: 250px;
+        text-align: left;
+        margin-top: 30px;
+        font-size: 16px;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        transform: translateX(-20px);
+       }
+
+      .fundo{
+        background-image: url("fundo.jpeg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        height: 973px;
+        width: 100%;
+        margin-top: 60px;
+        position: relative;
+      }
+      .not h2{
+        text-align: right;
+        font-size: 50px;
+        font-family: "Hind Kochi", "Hind", Arial, sans-serif;
+        color: rgb(110, 53, 17);
+        position: absolute;
+        top: 60px;
+        right: 70px;
+      }
+     .botoes{
+    display: flex;
+    flex-direction: row;
+    gap: 26px;
+    position: absolute;
+    top: 120px;
+    right: 70px;
+   }
+    .botoes a {
+    color: #FCECD8;
+    background-color: rgb(110, 53, 17);
+    border: 2px solid rgb(110, 53, 17);
+    padding: 10px 20px;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+    border-radius: 32px;
+    box-shadow: 2px 3px 8px rgb(43, 43, 43);
+    }
+   .botoes a:hover {
+   transform: scale(1.1);
+   }
+
+  .midia h1{
+    font-size: 25px;
+    text-align: center;
+    font-family: "Hind Kochi", "Hind", Arial, sans-serif;
+    color: rgb(110, 53, 17);
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 60px;
+  }
+ .midia h1::before,
+ .midia h1::after {
+    content: "";
+    flex: 0 1 15%;
+    height: 2px;
+    background-color: rgb(110, 53, 17);
+}
+.logos{
+display: flex;
+align-items: center;
+gap: 40px;
+justify-content: center;
+}
+.logos img {
+width: 54px;
+height: 54px;
+object-fit: contain;
+transition: 0.3s;
+}
+.logos a:hover{
+border-bottom: 3px solid rgb(110, 53, 17);
+padding-bottom: 5px;
+}
+
+.loca h2{
+    font-family:"Hind Kochi", "Hind", Arial, sans-serif;
+    font-size: 16px;
+    color:rgb(89, 121, 40);
+    border-bottom: 2px solid rgb(145, 172, 103);
+    padding-bottom: 10px;
+    margin: 100px auto 25px;
+    width: 70%;
+}
+.verloca{
+    background-image: url("localizada.png");
+    border-radius: 10px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 653px;
+    width: 70%;
+    margin: 0 auto;
+    position: relative;
+    font-family: "Hind Kochi", "Hind", Arial, sans-serif;
+}
+ .deus{
+position: absolute;
+bottom: 25px;
+right: 25px;
+text-decoration: none;
+
+}
+.deus h3{
+    text-align: center;
+    background-color:rgb(110, 53, 17) ;
+    border: 2px solid rgb(110, 53, 17);
+     color: #FCECD8;
+    padding: 10px 20px;
+    font-size: 18px;
+    border-radius: 32px;
+    box-shadow: 2px 3px 8px rgb(43, 43, 43);
+    transition: 0.3s;
+}
+.deus:hover {
+    transform: scale(1.1);
+}
+
+  footer {
+        margin-top: 100px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        padding: 10px 30px;
+        background-color:rgb(89, 121, 40) ;
+        }
+        .logo {
+           display: flex;
+           align-items: center;
+           gap: 10px;
+        }
+        .logo img {
+            width: 60px;
+            height: auto;
+        }
+        .nome-marca{
+            display: flex;
+            flex-direction: column;
+            color:white;
+            font-family: "Hind Kochi", "Hind", Arial, sans-serif;
+            font-weight: normal;
+        }
+        .nome-marca h1{
+           font-size: 16px;
+        }
+        .nome-marca h2{
+            font-size: 14px;
+        }
+        .nome-marca h3{
+            font-size: 12px;
+            margin-top: 6px;
+        }
+       footer p {
+        margin: 6px 0 0;
+        color: white;
+        font-family:  "Hind Kochi", "Hind", Arial, sans-serif;
+        font-size: 16px;
+       }
+
+        body.tema-escuro .titulo h1,
+        body.tema-escuro .loca h2 { color: rgb(181, 211, 140); border-bottom-color: rgb(145, 172, 103); }
+        body.tema-escuro .midia h1 { color: rgb(252, 236, 216); }
+        body.tema-escuro .midia h1::before,
+        body.tema-escuro .midia h1::after { background-color: rgb(252, 236, 216); }
+    </style>
+     <link rel="stylesheet" href="mobile.css">
+     <link rel="stylesheet" href="menu.css">
+    <link rel="stylesheet" href="fontes.css">
+</head>
+<body>
+    <header>
+     <div class="logo">
+            <img src="logo-2gaaae.png" alt="Emblema do 2º GAAAE">
+            <div class="nome-marca">
+                <h1>2<span class="ordinal">º</span>GAAAE</h1>
+                <h2>Exército Brasileiro</h2>
+                <h3>Braço forte • Mão amiga</h3>
+            </div>
+        </div>
+        <div class="acoes-topo">
+            <nav id="menu" aria-label="Navegação principal">
+                <a href="../inicio/index.html">Início</a>
+                <a href="../alistamento/index.html">Alistamento</a>
+                <a href="../graduacoes/index.html">Postos e Graduações</a>
+                <a href="../noticias/index.html">Notícias</a>
+                <a href="../login/index.html" class="login">Login</a>
+            </nav>
+            <button id="btnTema" class="btn-tema" type="button" aria-label="Ativar tema escuro" title="Ativar tema escuro" aria-pressed="false">
+                <svg class="icone-lua" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+                <svg class="icone-sol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+            </button>
+            <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path class="l1" d="M4 6h16"/><path class="l2" d="M4 12h16"/><path class="l3" d="M4 18h16"/></svg>
+            </button>
+        </div>
+    </header>
+    <main id="inicio">
+        <div class="titulo">
+            <h1>2º Grupo de Artilharia Antiaérea - Exército Brasileiro</h1>
+        </div>
+      <section>
+        <div class="caixa1">
+        <img src="WhatsApp Image 2026-11-07 at 19.41.27.jpeg" alt="Imagem do exército" id="exer1">
+        <div class="textos">
+        <p class="texto1">
+            O 2º Grupo de Artilharia Antiaérea (2º GAAAe) é uma unidade do Exército Brasileiro localizada na Fortaleza de Itaipu, em Praia Grande, São Paulo.
+        </p>
+            <p class="texto2">
+                 Criado em 3 de dezembro de 1940, o grupo tem como principal função contribuir para a proteção do espaço aéreo brasileiro, ajudando a defender o país contra possíveis ameaças vindas do ar.
+            </p>
+        </div>
+        </div>
+        <div class="caixa2">
+            <img src="WhatsApp Image 2026-11-07 at 19.38.44.jpeg" alt="Imagem do exército 2" id="exer2">
+            <p class="texto3">
+                O Grupo recebeu a denominação histórica e estandarte histórico de "Grupo José Bonifácio e Fernando de Noronha", por meio da Portaria Nº 948 do Comandante do Exército, de 21 de dezembro de 2004. A designação Grupo Fernando de Noronha representa justa homenagem pela participação do 1º / 2º Regimento de Artilharia Antiaérea na defesa do Arquipélago de Fernando de Noronha, durante a 2ª Guerra Mundial.
+            </p>
+        </div>
+      </section>
+    </main>
+    <aside>
+        <div class="fundo">
+            <div class="not">
+                <h2>Fique Por Dentro!</h2>
+            </div>
+<div class="botoes">
+    <a href="../noticias/index.html">Notícias</a>
+    <a href="../graduacoes/index.html">Graduações</a>
+    <a href="../alistamento/index.html">Alistamento</a>
+</div>
+        </div>
+    </aside>
+    <aside>
+        <div class="midia">
+    <h1>Acesse nossas Redes!</h1>
+</div>
+<div class="logos">
+    <a href="https://www.instagram.com/exercito_oficial/">
+        <img src="instagram_hd.png" alt="instagram">
+    </a>
+    <a href="https://www.facebook.com/exercito/">
+        <img src="facebook_hd.png" alt="facebook">
+    </a>
+    <a href="https://x.com/exercitooficial">
+        <img src="x_hd.png" alt="x twitter">
+    </a>
+    <a href="https://www.eb.mil.br/web/ouvidoria">
+        <img src="telefone_hd.png" alt="Ouvidoria">
+    </a>
+    <a href="https://www.youtube.com/@exercitooficial">
+        <img src="youtube_hd.png" alt="Youtube">
+    </a>
+</div>
+    </aside>
+    <section>
+        <div class="loca">
+            <h2>Estamos localizados</h2>
+        </div>
+        <div class="verloca">
+            <a class="deus" href="https://www.google.com/maps/place/24%C2%B000'51.1%22S+46%C2%B023'44.1%22W/@-24.0142,-46.398144,17z/data=!3m1!4b1!4m4!3m3!8m2!3d-24.0142!4d-46.3955691?entry=ttu&g_ep=EgoyMDI2MTExMC4wIKXMDSoASAFQAw%3D%3D">
+               <h3>Acesse o Mapa</h3>
+            </a>
+        </div>
+    </section>
+    <footer>
+        <div class="logo">
+            <img src="logo-2gaaae.png" alt="Emblema do 2º GAAAE">
+            <div class="nome-marca">
+                <h1>2<span class="ordinal">º</span>GAAAE</h1>
+                <h2>Exército Brasileiro</h2>
+                <h3>Braço forte • Mão amiga</h3>
+            </div>
+        </div>
+        <p class="direitos">© 2026 2º GAAAE – Todos os direitos reservados.</p>
+    </footer>
+     <script src="scrip.js"></script>
+</body>
+</html>

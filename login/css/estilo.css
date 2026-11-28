@@ -1,0 +1,416 @@
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            margin: 0;
+            background-color: #faf9f6;
+            font-family: Arial, sans-serif;
+        }
+
+        h1, h2, h3, h4 {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            font-weight: normal;
+        }
+
+        button, input {
+            font-family: inherit;
+        }
+
+        .pagina {
+            display: flex;
+            flex: 1;
+        }
+
+        .apresentacao {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            align-self: flex-start;
+            height: 100vh;
+            overflow-y: auto;
+            width: 45%;
+            padding: 50px 40px 40px;
+            background-color: #597828;
+            color: #fff8e7;
+            text-align: center;
+        }
+
+        .simbolo {
+            display: block;
+            width: 72px;
+            height: auto;
+        }
+
+        .apresentacao h2 {
+            margin: 24px 0 16px;
+            font-size: 16px;
+        }
+
+        .apresentacao h3 {
+            margin-bottom: 10px;
+            font-size: 13px;
+        }
+
+        .apresentacao h4 {
+            font-size: 11px;
+        }
+
+        .bolinha {
+            margin: 0 6px;
+        }
+
+        .valores {
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            gap: 30px;
+            margin-top: 95px;
+        }
+
+        .valor {
+            text-align: center;
+        }
+
+        .circulo {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto;
+            width: 68px;
+            height: 68px;
+            border-radius: 50%;
+        }
+
+        .circulo svg {
+            width: 26px;
+            height: 26px;
+            fill: none;
+            stroke: #fff8e7;
+            stroke-width: 1.4;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        .estrela {
+            position: absolute;
+            top: 9px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 10px;
+        }
+
+        .disciplina {
+            background-color: #944d25;
+        }
+
+        .disciplina svg {
+            margin-top: 8px;
+        }
+
+        .cidadania {
+            background-color: #73933f;
+        }
+
+        .servico {
+            border: 1px solid #c6c5a7;
+        }
+
+        .valor p {
+            margin: 18px 0 0;
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+            line-height: 2;
+            letter-spacing: 0.03em;
+        }
+
+        .menu-lateral {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 22px;
+            margin-top: auto;
+            padding-top: 50px;
+            font-family: Arial, sans-serif;
+            font-size: 13px;
+        }
+
+        .menu-lateral a {
+            color: #fff8e7;
+            text-decoration: none;
+        }
+
+        .menu-lateral a:hover {
+            text-decoration: underline;
+        }
+
+        .cadastro {
+            display: flex;
+            flex-direction: column;
+            width: 55%;
+            padding: 80px 2% 26px 0;
+        }
+
+        .lema {
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            gap: 12px;
+            margin: 0 1% 18px 0;
+            font-size: 9px;
+        }
+
+        .bandeira {
+            width: 22px;
+            height: 8px;
+            background: linear-gradient(to bottom, #2f5d2f 0 33%, #ffffff 33% 66%, #3d3d3d 66%);
+        }
+
+        .miolo {
+            width: 64%;
+            margin-left: 11.5%;
+        }
+
+        .miolo h1 {
+            margin-bottom: 20px;
+            color: #597828;
+            font-size: 28px;
+            line-height: 1.25;
+        }
+
+        .miolo h1 span {
+            color: #6a4b36;
+        }
+
+        .descricao {
+            margin: 0 0 22px 6px;
+            font-size: 12px;
+            line-height: 1.4;
+        }
+
+        .oculto {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            overflow: hidden;
+            clip: rect(0 0 0 0);
+            white-space: nowrap;
+        }
+
+        .campo {
+            position: relative;
+            margin-bottom: 16px;
+        }
+
+        .campo input {
+            width: 100%;
+            height: 38px;
+            padding: 0 44px 0 46px;
+            border: 1px solid #d9d0c2;
+            border-radius: 6px;
+            background-color: #f2ece1;
+            font-size: 11px;
+        }
+
+        .icone-campo {
+            position: absolute;
+            top: 50%;
+            left: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 22px;
+            height: 22px;
+            border-radius: 4px;
+            background-color: #597828;
+            transform: translateY(-50%);
+        }
+
+        .icone-campo svg {
+            width: 13px;
+            height: 13px;
+            fill: none;
+            stroke: #f2ece1;
+            stroke-width: 1.8;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        fieldset {
+            margin: 6px 0 20px;
+            padding: 0;
+            border: none;
+            font-size: 10px;
+        }
+
+        legend {
+            margin-bottom: 14px;
+            padding: 0;
+            font-size: 11px;
+        }
+
+        .opcao {
+            display: inline-block;
+            margin-right: 30px;
+        }
+
+        .opcao input {
+            accent-color: #597828;
+        }
+
+        button {
+            display: block;
+            width: 82%;
+            padding: 10px;
+            margin-bottom: 12px;
+            border-radius: 8px;
+            font-size: 13px;
+            cursor: pointer;
+        }
+
+        .cadastrar {
+            border: none;
+            background-color: #597828;
+            color: white;
+        }
+
+        .cancelar {
+            border: 1px solid #222222;
+            background-color: #d9d9d9;
+            color: #6a4b36;
+        }
+
+        .rodape-form {
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: auto;
+            padding: 24px 0 0 14%;
+        }
+
+        .direitos {
+            margin: 0;
+            color: #6a4b36;
+            font-family: Arial, sans-serif;
+            font-size: 13px;
+        }
+
+        .ordinal {
+            vertical-align: super;
+            font-size: 0.7em;
+        }
+
+        @media (max-width: 800px) {
+            .pagina {
+                flex-direction: column;
+            }
+
+            .apresentacao, .cadastro {
+                width: 100%;
+            }
+
+            .apresentacao {
+                position: static;
+                height: auto;
+                overflow-y: visible;
+                padding: 40px 24px;
+            }
+
+            .cadastro {
+                padding: 40px 24px 24px;
+            }
+
+            .valores {
+                margin-top: 50px;
+            }
+
+            .miolo {
+                width: 100%;
+                margin-left: 0;
+            }
+
+            button {
+                width: 100%;
+            }
+
+            .rodape-form {
+                padding-left: 0;
+            }
+        }
+
+        .tema-escuro .cadastro {
+            color: #f2ece1;
+            background-color: rgb(36, 40, 34);
+            --fundo-hover: #3d4c2e;
+        }
+
+        .tema-escuro .miolo h1 {
+            color: #b9d58d;
+        }
+
+        .tema-escuro .miolo h1 span,
+        .tema-escuro .direitos {
+            color: #eee0cb;
+        }
+
+        .tema-escuro .campo input {
+            color: #f2ece1;
+            background-color: #34382e;
+            border-color: #777e6e;
+        }
+
+        .tema-escuro .campo input::placeholder {
+            color: #ddd9ce;
+        }
+
+        .btn-tema {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            align-self: flex-end;
+            width: 42px;
+            height: 42px;
+            margin: 0 1% 14px 0;
+            padding: 0;
+            border: 1px solid #597828;
+            border-radius: 50%;
+            background-color: rgba(89, 120, 40, 0.1);
+            color: #597828;
+            transition: background-color 0.3s, transform 0.3s;
+        }
+        .btn-tema:hover {
+            background-color: rgba(89, 120, 40, 0.22);
+            transform: scale(1.1);
+        }
+        .btn-tema:focus-visible {
+            outline: 2px solid #597828;
+            outline-offset: 2px;
+        }
+        .btn-tema svg {
+            display: block;
+            width: 22px;
+            height: 22px;
+            fill: none;
+            stroke: currentColor;
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+        .btn-tema .icone-sol { display: none; }
+        .tema-escuro .btn-tema {
+            border-color: #b9d58d;
+            background-color: rgba(255, 255, 255, 0.08);
+            color: #b9d58d;
+        }
+        .tema-escuro .btn-tema:hover { background-color: rgba(255, 255, 255, 0.18); }
+        .tema-escuro .btn-tema .icone-lua { display: none; }
+        .tema-escuro .btn-tema .icone-sol { display: block; }
